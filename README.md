@@ -2,7 +2,6 @@
 
 ![Downloads](https://img.shields.io/github/downloads/EmirCoco37/MultiRobloxLauncher/total?color=brightgreen)
 ![Latest Downloads](https://img.shields.io/github/downloads/EmirCoco37/MultiRobloxLauncher/latest/total?color=brightgreen)
-
 **Closed Source | Windows 10/11 x64**
 
 A portable Windows launcher for managing multiple Roblox accounts and running multiple Roblox clients at the same time.
